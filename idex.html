@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undangan Ulang Tahun</title>
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hubungkan CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-content">
+        <h1 class="name">Selamat Ulang Tahun, <span class="highlight">[adit]</span>!</h1>
+        <p class="subtitle">Mari rayakan momen spesial ini bersama — penuh tawa, kue, dan kenangan.</p>
+        <div class="meta">
+          <div><strong>Tanggal:</strong> <span>Selasa, 14 juliy 2025</span></div>
+          <div><strong>Waktu:</strong> <span>19:00 WIB</span></div>
+          <div><strong>Tempat:</strong> <span>[rumah saya / kp.cidagel]</span></div>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#rsvp">Konfirmasi Kehadiran</a>
+          <a class="btn btn-ghost" href="#detail">Lihat Detail</a>
+        </div>
+      </div>
+
+      <!-- dekorasi confetti simpel -->
+      <div class="confetti" aria-hidden="true">
+        <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span>
+        <span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span>
+      </div>
+    </header>
+
+    <main class="card-wrap">
+      <section class="card" id="detail">
+        <h2>Apa yang akan terjadi</h2>
+        <p>Acara santai, games ringkas, potong kue, dan foto bersama. Bawa senyum terbaikmu!</p>
+
+        <ul class="timeline">
+          <li><strong>19:00</strong> - Kedatangan & sambutan</li>
+          <li><strong>19:30</strong> - Games & hiburan</li>
+          <li><strong>20:30</strong> - Potong kue</li>
+          <li><strong>21:00</strong> - Foto bersama & penutup</li>
+        </ul>
+
+        <div class="location">
+          <h3>Lokasi</h3>
+          <p>[cidagel],</p>
+        </div>
+      </section>
+
+      <aside class="card rsvp" id="rsvp">
+        <h2>Konfirmasi (RSVP)</h2>
+        <form onsubmit="event.preventDefault(); alert('Terima kasih — konfirmasi terkirim!')">
+          <label>
+            Nama
+            <input type="text" placeholder="Nama lengkap" required>
+          </label>
+          <label>
+            Kehadiran
+            <select required>
+              <option value="">Pilih...</option>
+              <option>Hadir</option>
+              <option>Tidak Hadir</option>
+            </select>
+          </label>
+          <label>
+            Pesan untuk tuan/puan rumah (opsional)
+            <textarea placeholder="Tulis pesan singkat..."></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Kirim Konfirmasi</button>
+        </form>
+
+        <p class="note">atau hubungi via WhatsApp: <a href="https://wa.me/6281212345678" target="_blank">0812-1234-5678</a></p>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <p>Dibuat dengan ♥ — jangan lupa bawa mood bahagia!</p>
+    </footer>
+  </div>
+
+  <!-- (opsional) sedikit script kecil untuk efek scroll halus -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
